@@ -40,7 +40,7 @@ This function has global effect. Unit will only be able to buy items of equal or
 | permissionLevel | Number - The permission level to set.            |
 
 ## View Tracking Data
-There is currently no functionality to view the data. Sorry.
+To view the tracking data, you have to be logged in as admin. Use the chatcommand `#lbmstats`.
 
 ## Clear Tracking Data
 To clear the tracking data of a mission use `[trackingTag] call grad_lbm_fnc_clearTrackingData`.
