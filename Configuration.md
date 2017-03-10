@@ -12,12 +12,13 @@ Buyables are defined in your `description.ext`.
 
 ## Module Attributes
 
-| Option            | Explanation                                                                                                                             |
-|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| `vehicleMarkers`  | 0/1 - Sets if a 3D marker will be displayed on bought vehicles and units (optional). On by default.                                     |
-| `permissionLevel` | Number - Sets permission level needed to be able to buy anything (optional). Default is 0.                                              |
-| `tracking`        | 0/1 - Sets if purchases will be tracked and saved in profileNamespace of server (optional). Default is 0.                               |
-| `trackingTag`     | String - The tag that this missions tracking data will be saved under. Can be the same in two different missions to combine their data. |
+| Option            | Explanation                                                                                                                                                                                                                         |
+|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `vehicleMarkers`  | 0/1 - Sets if a 3D marker will be displayed on bought vehicles and units (optional). On by default.                                                                                                                                 |
+| `permissionLevel` | Number - Sets permission level needed to be able to buy anything (optional). Default is 0.                                                                                                                                          |
+| `tracking`        | 0/1 - Sets if purchases will be tracked and saved in profileNamespace of server (optional). Default is 0.                                                                                                                           |
+| `trackingTag`     | String - The tag that this missions tracking data will be saved under. Can be the same in two different missions to combine their data.                                                                                             |
+| `trackingCleanup` | 0/1 - Sets if sets/categories/items that no longer exist in CfgGradBuymenu will be deleted from tracking data on mission start (optional). Useful if you have different missions that save under the same trackingTag Default is 1. |
 
 ## Buyables Set Attributes
 

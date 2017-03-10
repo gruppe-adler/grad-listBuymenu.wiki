@@ -1,4 +1,4 @@
-To implement the Buymenu into our mission, we have several functions at our disposal. First we need an object to attach the Buymenu interaction to.
+To implement the Buymenu into our mission, we have several functions at our disposal.
 
 <!-- TOC depthFrom:1 depthTo:2 withLinks:1 updateOnSave:0 orderedList:0 -->
 
