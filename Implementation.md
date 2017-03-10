@@ -1,0 +1,84 @@
+To implement the Buymenu into our mission, we have several functions at our disposal. First we need an object to attach the Buymenu interaction to.
+
+So we have two sets of buyables. One called "AmericanStuff" and one "RussianStuff". To add the interaction to open the buymenu, we do this:
+
+
+## grad_lbm_fnc_addInteraction
+This function adds the Buymenu interaction to an object. This object can be anything, even the local `player` (in which case it will be a self-interaction).
+
+### Syntax
+`[object,buyables set,cargospace,vehiclespawn,shopname,action description,condition] call grad_lbm_fnc_addInteraction`
+
+| Parameter                     | Explanation                                                                                                                                                                                                            |
+|-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| object                        | Object - The object that the interaction will be attached to.                                                                                                                                                          |
+| buyables set                  | String - The buyables set that this buymenu will get its items from.                                                                                                                                                   |
+| cargospace                    | Object or PositionASL - An object with an inventory, that bought items will be placed in, in case player has no space. If position is used, items will be placed on the ground at position.                            |
+| vehiclespawn                  | Object or Position - Bought vehicles and units will try to spawn here. Can be the same as parameter 0. If object is used, vehicles will spawn with a minimum distance to object (so use `getpos object` for helipads). |
+| shopname (optional)           | String  - Name of this buymenu. Displayed in title bar. Default is empty.                                                                                                                                              |
+| action description (optional) | String - Display name of this action. Default is "Buy Gear".                                                                                                                                                           |
+| condition (optional)          | Code - Condition for the action to be displayed.                                                                                                                                                                       |
+| position (optional)           | Position array, Position code or Selection Name - Position of interaction. Only relevant if custom action path is used.                                                                                                |
+| distance (optional)           | Number - Interaction distance. Only relevant if custom action path is used.                                                                                                                                            |
+| action path (optional)        | Array - ACE action path. Defaults to ["ACE_SelfActions"] or ["ACE_MainActions"]                                                                                                                                        |
+
+### Example
+Let's stick with the example that we used in [[Configuration]]. We have a vehicle called `aHumvee`, we have the buyables set `AmericanStuff` that we created, we want items to be placed into the Humvee if the buyer does not have enough space, we want vehicles to spawn on a nearby helipad called `aHelipad`, we want the store to be called `American Store`, we want the interaction to read `Buy American Things` and lastly we only want to allow BLUFOR players to be able to access the menu.
+
+```sqf
+//interaction for Americans:
+[aHumvee,"AmericanStuff",aHumvee,aHelipad,"American Store","Buy American Things",{side player == WEST}] call grad_lbm_fnc_addInteraction;
+```
+
+## grad_lbm_fnc_addFunds
+This function adds funds to a unit. You can use a negative value to detract from their funds. Funds will never go below 0. Effect is global, this can be executed anywhere.
+
+### Syntax
+`[unit,funds] call grad_lbm_fnc_addFunds`
+
+| Parameter       | Explanation                                      |
+|-----------------|--------------------------------------------------|
+| unit            | Object - The unit whose funds to set.            |
+| funds           | Number - The funds to add to the unit.           |
+
+### Example
+```sqf
+[player,5000] call grad_lbm_fnc_addFunds;
+```
+
+## grad_lbm_fnc_getFunds
+Gets the funds of a unit. Unit does not have to be local.
+
+### Syntax
+`[unit] call grad_lbm_fnc_getFunds`
+
+| Parameter | Explanation                          |
+|-----------|--------------------------------------|
+| unit      | Object - The unit whose funds to get |
+
+### Example
+```sqf
+_soldier1Funds = [soldier1] call grad_lbm_fnc_getFunds;
+```
+
+## grad_lbm_fnc_setPermissionLevel
+Sets a units permission level. Unit will only be able to buy items of equal or lower permission level. If no permission level is set, unit has level 0. This function has global effect.
+
+### Syntax
+`[unit, permissionLevel] call grad_lbm_fnc_setPermissionLevel`
+
+| Parameter       | Explanation                                      |
+|-----------------|--------------------------------------------------|
+| unit            | Object - The unit whose permission level to set. |
+| permissionLevel | Number - The permission level to set.            |
+
+### Example
+```sqf
+[commander, 20] call grad_lbm_fnc_setPermissionLevel;
+[someGrunt, 2] call grad_lbm_fnc_setPermissionLevel;
+```
+
+## Next Page
+Now that we have the buymenu access in our mission, let's take a look at how to actually use it.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Usage)

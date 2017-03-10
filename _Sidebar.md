@@ -6,4 +6,5 @@ GRAD List-Buymenu
 * [[Home]]
 * [[Installation]]
 * [[Configuration]]
+* [[Implementation]]
 * [[Usage]]

@@ -81,19 +81,12 @@ The script saved in `code` is called when an item is bought. It will be called o
 
 
 ## Example
-This is what your `description.ext` needs for grad-listbuymenu to work:
-```sqf
-//these are required
-#define MODULES_DIRECTORY node_modules
-#include "node_modules\grad-listBuymenu\grad_listBuymenu.hpp"
-class CfgFunctions {
-    #include "node_modules\grad-listBuymenu\cfgFunctions.hpp"
-};
-```
 
-Now we configure what can be bought. This also goes into your `description.ext`:
 ```sqf
 class CfgGradBuymenu {
+    vehicleMarkers = 1;
+    tracking = 1;
+    trackingTag = "myMission";
 
     //buyables set:
     class AmericanStuff {
@@ -116,6 +109,7 @@ class CfgGradBuymenu {
         class Units {
             displayname = "Units";
             kindOf = "Units";
+            tracking = 0;
 
             class B_Soldier_SL_F {
                 displayName = "NATO Squadleader (x3)";
@@ -161,16 +155,7 @@ class CfgGradBuymenu {
 };
 ```
 
-So we have two sets of buyables. One called "AmericanStuff" and one "RussianStuff". To add the interaction to open the buymenu, we do this:
-```sqf
-//interaction for Americans:
-[aHumvee,"AmericanStuff",aHumvee,aHelipad,"American Store","Buy American Things",{side player == WEST}] call grad_lbm_fnc_addInteraction;
-
-//interaction for Russians:
-[aRadioTruck,"RussianStuff",aBoxNearTheTruck,[4582,1452,0],"Russian Store","Buy Russian Things",{side player == EAST}] call grad_lbm_fnc_addInteraction;
-```
-
 ## Next Page
-Alright, configuration complete. Let's take a look at how to actually use it.
+Alright, configuration complete. Let's take a look at how to implement it in our mission.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](Usage)
+[![](http://i.imgur.com/G0ZmvsF.png)](Implementation)
