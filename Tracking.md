@@ -19,7 +19,7 @@ Enables/disables tracking during mission time. Overrides the config setting. Use
 ```
 
 ## grad_lbm_tracking_fnc_deleteEntry
-Deletes a specific buyables set or category or item from tracking data.
+Deletes a specific buyables set or category or item from tracking data. This function has the be executed on the server.
 
 ### Syntax
 `[entryPath,trackingTag] call grad_lbm_tracking_fnc_deleteEntry`
@@ -29,8 +29,13 @@ Deletes a specific buyables set or category or item from tracking data.
 | entryPath              | Array - The path to the entry that you want to delete. If this is just [buyables set], the whole set will be deleted. If this is [buyables set,category], the category will be deleted. If this is [buyables set,category,item], only the item will be deleted |
 | trackingTag (optional) | String - The tag that you want want to delete an entry of. Defaults to the tag of the currently loaded mission.                                                                                                                                                |
 
+### Example
+```sqf
+[["us_army","accessories","optic_LRPS"],"myTag] call grad_lbm_tracking_fnc_deleteEntry;
+```
+
 ## grad_lbm_tracking_fnc_clearTrackingData
-Clears the tracking data of a mission. This function has to be executed on server.
+Clears the tracking data of a mission. This function has to be executed on the server.
 
 ### Syntax
 `[trackingTag] call grad_lbm_tracking_fnc_clearTrackingData`
