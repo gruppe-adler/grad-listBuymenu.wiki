@@ -1,7 +1,13 @@
 To implement the Buymenu into our mission, we have several functions at our disposal. First we need an object to attach the Buymenu interaction to.
 
-So we have two sets of buyables. One called "AmericanStuff" and one "RussianStuff". To add the interaction to open the buymenu, we do this:
+<!-- TOC depthFrom:1 depthTo:2 withLinks:1 updateOnSave:0 orderedList:0 -->
 
+- [grad_lbm_fnc_addInteraction](#gradlbmfncaddinteraction)
+- [grad_lbm_fnc_addFunds](#gradlbmfncaddfunds)
+- [grad_lbm_fnc_getFunds](#gradlbmfncgetfunds)
+- [grad_lbm_fnc_setPermissionLevel](#gradlbmfncsetpermissionlevel)
+
+<!-- /TOC -->
 
 ## grad_lbm_fnc_addInteraction
 This function adds the Buymenu interaction to an object. This object can be anything, even the local `player` (in which case it will be a self-interaction).
