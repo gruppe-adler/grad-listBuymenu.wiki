@@ -34,6 +34,7 @@ Buyables are defined in your `description.ext`.
 |-------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | `kindOf`          | String - Sets type of category. (see below)                                                                                               |
 | `displayName`     | String - Sets display name of category (optional). Category classname is used by default.                                                 |
+| `description`     | String - Description of category (optional). Gets prepended to item descriptions.                                                         |
 | `permissionLevel` | Number - Sets permission level needed to be able to buy from this category. Overrides buyables set permission level (optional).           |
 | `spawnEmpty`      | 0/1 - Sets if vehicles of this category will spawn with empty inventory (optional). Off by default. Only available for type `"Vehicles"`  |
 | `condition`       | String - Condition for this category to be displayed (optional).                                                                          |
