@@ -104,7 +104,7 @@ class CfgGradBuymenu {
                 description = "The M240 is a belt-fed, gas-operated general purpose machine gun firing the 7.62x51mm NATO cartridge.";
                 price = 2500;
                 stock = 5;
-                opticsItem = optic_Aco
+                opticsItem = "optic_Aco";
             };
         };
 
