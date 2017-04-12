@@ -15,18 +15,19 @@ This function adds the Buymenu interaction to an object. This object can be anyt
 ### Syntax
 `[object,buyables set,cargospace,vehiclespawn,shopname,action description,condition] call grad_lbm_fnc_addInteraction`
 
-| Parameter                     | Explanation                                                                                                                                                                                                            |
-|-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| object                        | Object - The object that the interaction will be attached to.                                                                                                                                                          |
-| buyables set                  | String - The buyables set that this buymenu will get its items from.                                                                                                                                                   |
-| cargospace                    | Object or PositionASL - An object with an inventory, that bought items will be placed in, in case player has no space. If position is used, items will be placed on the ground at position.                            |
-| vehiclespawn                  | Object or Position - Bought vehicles and units will try to spawn here. Can be the same as parameter 0. If object is used, vehicles will spawn with a minimum distance to object (so use `getpos object` for helipads). |
-| shopname (optional)           | String  - Name of this buymenu. Displayed in title bar. Default is empty.                                                                                                                                              |
-| action description (optional) | String - Display name of this action. Default is "Buy Gear".                                                                                                                                                           |
-| condition (optional)          | Code - Condition for the action to be displayed.                                                                                                                                                                       |
-| position (optional)           | Position array, Position code or Selection Name - Position of interaction. Only relevant if custom action path is used.                                                                                                |
-| distance (optional)           | Number - Interaction distance. Only relevant if custom action path is used.                                                                                                                                            |
-| action path (optional)        | Array - ACE action path. Defaults to ["ACE_SelfActions"] or ["ACE_MainActions"]                                                                                                                                        |
+ Parameter                     | Explanation                                                                                                                                                                                                            
+-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ object                        | Object - The object that the interaction will be attached to.                                                                                                                                                          
+ buyables set                  | String - The buyables set that this buymenu will get its items from.                                                                                                                                                   
+ cargospace                    | Object or PositionASL - An object with an inventory, that bought items will be placed in, in case player has no space. If position is used, items will be placed on the ground at position.                            
+ vehiclespawn                  | Object or Position - Bought vehicles and units will try to spawn here. Can be the same as parameter 0. If object is used, vehicles will spawn with a minimum distance to object (so use `getpos object` for helipads).
+ shopname (optional)           | String  - Name of this buymenu. Displayed in title bar. Default is empty.                                                                                                                                              
+ action description (optional) | String - Display name of this action. Default is "Buy Gear".                                                                                                                                                           
+ condition (optional)          | Code - Condition for the action to be displayed.                                                                                                                                                                       
+ position (optional)           | Position array, Position code or Selection Name - Position of interaction. Only relevant if custom action path is used.                                                                                                
+ distance (optional)           | Number - Interaction distance. Only relevant if custom action path is used.                                                                                                                                            
+ action path (optional)        | Array - ACE action path. Defaults to ["ACE_SelfActions"] or ["ACE_MainActions"]
+ account (optional)        | Side or Object - The account to buy things with. If this is of type Side, the global account of that side is used.
 
 ### Example
 Let's stick with the example that we used in [[Configuration]]. We have a vehicle called `aHumvee`, we have the buyables set `AmericanStuff` that we created, we want items to be placed into the Humvee if the buyer does not have enough space, we want vehicles to spawn on a nearby helipad called `aHelipad`, we want the store to be called `American Store`, we want the interaction to read `Buy American Things` and lastly we only want to allow BLUFOR players to be able to access the menu.
@@ -40,27 +41,28 @@ Let's stick with the example that we used in [[Configuration]]. We have a vehicl
 This function adds funds to a unit. You can use a negative value to detract from their funds. Funds will never go below 0. Effect is global, this can be executed anywhere.
 
 ### Syntax
-`[unit,funds] call grad_lbm_fnc_addFunds`
+`[account,funds] call grad_lbm_fnc_addFunds`
 
-| Parameter       | Explanation                                      |
-|-----------------|--------------------------------------------------|
-| unit            | Object - The unit whose funds to set.            |
-| funds           | Number - The funds to add to the unit.           |
+| Parameter | Explanation                                           |
+|-----------|-------------------------------------------------------|
+| account   | Object or Side - The unit or side whose funds to set. |
+| funds     | Number - The funds to add to the unit.                |
 
 ### Example
 ```sqf
 [player,5000] call grad_lbm_fnc_addFunds;
+[WEST,2000] call grad_lbm_fnc_addFunds;
 ```
 
 ## grad_lbm_fnc_getFunds
 Gets the funds of a unit. Unit does not have to be local.
 
 ### Syntax
-`[unit] call grad_lbm_fnc_getFunds`
+`[account] call grad_lbm_fnc_getFunds`
 
-| Parameter | Explanation                          |
-|-----------|--------------------------------------|
-| unit      | Object - The unit whose funds to get |
+| Parameter | Explanation                                           |
+|-----------|-------------------------------------------------------|
+| account   | Object or Side - The unit or side whose funds to get. |
 
 ### Example
 ```sqf
@@ -82,6 +84,22 @@ Sets a units permission level. Unit will only be able to buy items of equal or l
 ```sqf
 [commander, 20] call grad_lbm_fnc_setPermissionLevel;
 [someGrunt, 2] call grad_lbm_fnc_setPermissionLevel;
+```
+
+## grad_lbm_fnc_getPermissionLevel
+Gets a units permission level.
+
+### Syntax
+`[unit, permissionLevel] call grad_lbm_fnc_getPermissionLevel`
+
+| Parameter       | Explanation                                      |
+|-----------------|--------------------------------------------------|
+| unit            | Object - The unit whose permission level to get. |
+
+### Example
+```sqf
+[commander] call grad_lbm_fnc_getPermissionLevel;
+[someGrunt] call grad_lbm_fnc_getPermissionLevel;
 ```
 
 ## Next Page
