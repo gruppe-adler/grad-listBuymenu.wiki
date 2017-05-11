@@ -13,7 +13,7 @@ To implement the Buymenu into our mission, we have several functions at our disp
 This function adds the Buymenu interaction to an object. This object can be anything, even the local `player` (in which case it will be a self-interaction).
 
 ### Syntax
-`[object,buyables set,cargospace,vehiclespawn,shopname,action description,condition] call grad_lbm_fnc_addInteraction`
+`[object,buyables set,cargospace,vehiclespawn,shopname,action description,condition,position,distance,action path,account] call grad_lbm_fnc_addInteraction`
 
  Parameter                     | Explanation                                                                                                                                                                                                            
 -------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -28,6 +28,7 @@ This function adds the Buymenu interaction to an object. This object can be anyt
  distance (optional)           | Number - Interaction distance. Only relevant if custom action path is used.                                                                                                                                            
  action path (optional)        | Array - ACE action path. Defaults to ["ACE_SelfActions"] or ["ACE_MainActions"]
  account (optional)        | Side or Object - The account to buy things with. If this is of type Side, the global account of that side is used.
+
 
 ### Example
 Let's stick with the example that we used in [[Configuration]]. We have a vehicle called `aHumvee`, we have the buyables set `AmericanStuff` that we created, we want items to be placed into the Humvee if the buyer does not have enough space, we want vehicles to spawn on a nearby helipad called `aHelipad`, we want the store to be called `American Store`, we want the interaction to read `Buy American Things` and lastly we only want to allow BLUFOR players to be able to access the menu.
