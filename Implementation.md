@@ -55,6 +55,23 @@ This function adds funds to a unit. You can use a negative value to detract from
 [WEST,2000] call grad_lbm_fnc_addFunds;
 ```
 
+## grad_lbm_fnc_setFunds
+This function sets funds of an account. Effect is global.
+
+### Syntax
+`[account,funds] call grad_lbm_fnc_setFunds`
+
+| Parameter | Explanation                                           |
+|-----------|-------------------------------------------------------|
+| account   | Object or Side - The unit or side whose funds to set. |
+| funds     | Number - The funds to add to the unit.                |
+
+### Example
+```sqf
+[player,5000] call grad_lbm_fnc_setFunds;
+[WEST,2000] call grad_lbm_fnc_setFunds;
+```
+
 ## grad_lbm_fnc_getFunds
 Gets the funds of a unit. Unit does not have to be local.
 
