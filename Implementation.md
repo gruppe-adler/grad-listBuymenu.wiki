@@ -27,7 +27,7 @@ This function adds the Buymenu interaction to an object. This object can be anyt
  position (optional)           | Position array, Position code or Selection Name - Position of interaction. Only relevant if custom action path is used.                                                                                                
  distance (optional)           | Number - Interaction distance. Only relevant if custom action path is used.                                                                                                                                            
  action path (optional)        | Array - ACE action path. Defaults to ["ACE_SelfActions"] or ["ACE_MainActions"]
- account (optional)        | Side or Object - The account to buy things with. If this is of type Side, the global account of that side is used.
+ account (optional)        | Side or Object - The account to buy things with. If this is of type Side, the global account of that side is used. Leave nil if player account is to be used.
 
 
 ### Example
