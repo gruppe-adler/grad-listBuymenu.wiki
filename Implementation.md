@@ -87,6 +87,59 @@ Gets the funds of a unit. Unit does not have to be local.
 _soldier1Funds = [soldier1] call grad_lbm_fnc_getFunds;
 ```
 
+## grad_lbm_fnc_addStock
+Adds stock to an item. Global effect. To avoid synchronization issues, execute on server only. Returns new stock or -1 if failed.
+
+### Syntax
+`[buyables set name, category name, item name, amount] call grad_lbm_fnc_addStock`
+
+| Parameter         | Explanation                              |
+|-------------------|------------------------------------------|
+| buyables set name | String - Name of the buyables set.       |
+| category name     | String - Name of the category.           |
+| item name         | String - Classname of the item.          |
+| amount            | Number - Amount to add to current stock. |
+
+### Example
+```sqf
+_newBandagesStock = ["RussianStuff","Items","ACE_fieldDressing",10] call grad_lbm_fnc_addStock;
+```
+
+## grad_lbm_fnc_setStock
+Sets stock of an item. Global effect. To avoid synchronization issues, execute on server only. Returns new stock or -1 if failed.
+
+### Syntax
+`[buyables set name, category name, item name, amount] call grad_lbm_fnc_setStock`
+
+| Parameter         | Explanation                          |
+|-------------------|--------------------------------------|
+| buyables set name | String - Name of the buyables set.   |
+| category name     | String - Name of the category.       |
+| item name         | String - Classname of the item.      |
+| amount            | Number - Amount to set the stock to. |
+
+### Example
+```sqf
+_newBandagesStock = ["RussianStuff","Items","ACE_fieldDressing",10] call grad_lbm_fnc_setStock;
+```
+
+## grad_lbm_fnc_getStock
+Returns stock of an item.
+
+### Syntax
+`[buyables set name, category name, item name] call grad_lbm_fnc_getStock`
+
+| Parameter         | Explanation                        |
+|-------------------|------------------------------------|
+| buyables set name | String - Name of the buyables set. |
+| category name     | String - Name of the category.     |
+| item name         | String - Classname of the item.    |
+
+### Example
+```sqf
+_currentStock = ["AmericanStuff","Weapons","rhs_weap_m240G"] call grad_lbm_fnc_getStock;
+```
+
 ## grad_lbm_fnc_setPermissionLevel
 Sets a units permission level. Unit will only be able to buy items of equal or lower permission level. If no permission level is set, unit has level 0. This function has global effect.
 
