@@ -6,6 +6,9 @@ To implement the Buymenu into our mission, we have several functions at our disp
 - [grad_lbm_fnc_addFunds](#gradlbmfncaddfunds)
 - [grad_lbm_fnc_getFunds](#gradlbmfncgetfunds)
 - [grad_lbm_fnc_setPermissionLevel](#gradlbmfncsetpermissionlevel)
+- [grad_lbm_fnc_addStock](#grad_lbm_fnc_addStock)
+- [grad_lbm_fnc_setStock](#grad_lbm_fnc_setStock)
+- [grad_lbm_fnc_getStock](#grad_lbm_fnc_getStock)
 
 <!-- /TOC -->
 
