@@ -2,13 +2,13 @@ To implement the Buymenu into our mission, we have several functions at our disp
 
 <!-- TOC depthFrom:1 depthTo:2 withLinks:1 updateOnSave:0 orderedList:0 -->
 
-- [grad_lbm_fnc_addInteraction](#gradlbmfncaddinteraction)
-- [grad_lbm_fnc_addFunds](#gradlbmfncaddfunds)
-- [grad_lbm_fnc_getFunds](#gradlbmfncgetfunds)
-- [grad_lbm_fnc_setPermissionLevel](#gradlbmfncsetpermissionlevel)
-- [grad_lbm_fnc_addStock](#grad_lbm_fnc_addStock)
-- [grad_lbm_fnc_setStock](#grad_lbm_fnc_setStock)
-- [grad_lbm_fnc_getStock](#grad_lbm_fnc_getStock)
+- [grad_lbm_fnc_addInteraction](#grad_lbm_fnc_addinteraction)
+- [grad_lbm_fnc_addFunds](#grad_lbm_fnc_addfunds)
+- [grad_lbm_fnc_getFunds](#grad_lbm_fnc_getfunds)
+- [grad_lbm_fnc_setPermissionLevel](#grad_lbm_fnc_setpermissionlevel)
+- [grad_lbm_fnc_addStock](#grad_lbm_fnc_addstock)
+- [grad_lbm_fnc_setStock](#grad_lbm_fnc_setstock)
+- [grad_lbm_fnc_getStock](#grad_lbm_fnc_getstock)
 
 <!-- /TOC -->
 
