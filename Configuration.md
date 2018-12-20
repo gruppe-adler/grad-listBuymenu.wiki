@@ -42,25 +42,26 @@ Buyables are defined in your `description.ext`.
 
 ## Item Attributes
 
-| Option            | Explanation                                                                                                                                          |
-|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `displayName`     | String - Sets display name of item. (optional, actual displayName of item is used if it has one)                                                     |
-| `description`     | String - Sets description of item. Supports structured text. (optional, for CfgWeapon items their short description is used)                         |
-| `price`           | Number - Sets price of (one set of) this item.                                                                                                       |
-| `stock`           | Number - Sets total amount of this item that can be bought.                                                                                          |
-| `amount`          | Number - Sets amount of this item that buyer gets per click of buy button (optional). Default is 1. Only available for type `"Items"` and `"Units"`. |
-| `code`            | String - Sets code that is executed when item is bought (optional). (see below)                                                                      |
-| `picture`         | String - Path to custom picture for this item (optional). By default the UI picture, that most objects in Arma have, is used.                        |
-| `kindOf`          | String - Overrides category type for this item (optional).                                                                                           |
-| `muzzleItem`      | String - Sets muzzle item (i.e. suppressor) that is included with this item (optional). Only available for type `"Weapons"`                          |
-| `opticsItem`      | String - Sets optics item (i.e. red dot) that is included with this item (optional). Only available for type `"Weapons"`                             |
-| `pointerItem`     | String - Sets pointer item (i.e. gunlight) that is included with this item (optional). Only available for type `"Weapons"`                           |
-| `underbarrelItem` | String - Sets underbarrel item (i.e. bipod) that is included with this item (optional). Only available for type `"Weapons"`                          |
-| `previewScale`    | Number - Sets scale factor for 3D object preview in case this item displays too small/big (optional). Only available for type `"Vehicles"`           |
-| `permissionLevel` | Number - Sets permission level needed to be able to buy this item. Overrides category permission level (optional).                                   |
-| `spawnEmpty`      | 0/1 - Sets if this vehicle will spawn with empty inventory (optional). Overrides category setting. Only available for type `"Vehicles"`              |
-| `condition`       | String - Condition for this item to be displayed (optional). Does *not* Override category condition.                                                 |
-| `tracking`        | 0/1 - Sets if purchases will be tracked and saved in profileNamespace of server (optional). Overrides category setting. Default is 0.                |
+| Option            | Explanation                                                                                                                                                                  |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `displayName`     | String - Sets display name of item. (optional, actual displayName of item is used if it has one)                                                                             |
+| `description`     | String - Sets description of item. Supports structured text. (optional, for CfgWeapon items their short description is used)                                                 |
+| `price`           | Number - Sets price of (one set of) this item.                                                                                                                               |
+| `stock`           | Number - Sets total amount of this item that can be bought.                                                                                                                  |
+| `amount`          | Number - Sets amount of this item that buyer gets per click of buy button (optional). Default is 1. Only available for type `"Items"` and `"Units"`.                         |
+| `code`            | String - Sets code that is executed when item is bought (optional). (see below)                                                                                              |
+| `picture`         | String - Path to custom picture for this item (optional). By default the UI picture, that most objects in Arma have, is used.                                                |
+| `kindOf`          | String - Overrides category type for this item (optional).                                                                                                                   |
+| `muzzleItem`      | String - Sets muzzle item (i.e. suppressor) that is included with this item (optional). Only available for type `"Weapons"`                                                  |
+| `opticsItem`      | String - Sets optics item (i.e. red dot) that is included with this item (optional). Only available for type `"Weapons"`                                                     |
+| `pointerItem`     | String - Sets pointer item (i.e. gunlight) that is included with this item (optional). Only available for type `"Weapons"`                                                   |
+| `underbarrelItem` | String - Sets underbarrel item (i.e. bipod) that is included with this item (optional). Only available for type `"Weapons"`                                                  |
+| `previewScale`    | Number - Sets scale factor for 3D object preview in case this item displays too small/big (optional). Only available for type `"Vehicles"`                                   |
+| `permissionLevel` | Number - Sets permission level needed to be able to buy this item. Overrides category permission level (optional).                                                           |
+| `spawnEmpty`      | 0/1 - Sets if this vehicle will spawn with empty inventory (optional). Overrides category setting. Only available for type `"Vehicles"`                                      |
+| `vehicleInit`     | String - Variants and animations array in format "[variant,animations]". See [BIS_fnc_initVehicle](https://community.bistudio.com/wiki/BIS_fnc_initVehicle) for possible values (optional). |
+| `condition`       | String - Condition for this item to be displayed (optional). Does *not* Override category condition.                                                                         |
+| `tracking`        | 0/1 - Sets if purchases will be tracked and saved in profileNamespace of server (optional). Overrides category setting. Default is 0.                                        |
 
 ## Category Types
 Because different types of items require different spawn routines, the type of a category needs to be defined. Available types are:
