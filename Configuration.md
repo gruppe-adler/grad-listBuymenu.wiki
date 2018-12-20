@@ -139,6 +139,7 @@ class CfgGradBuymenu {
                 picture = "myPictureFolder\sportscar.paa";  //this item uses a custom picture
                 code = "(_this select 2) setFuel 0.5";  //this car will spawn with half a tank of gas                
                 spawnEmpty = true;
+                vehicleInit = "['Orange',false]";
             };
         };
 
