@@ -59,7 +59,7 @@ Buyables are defined in your `description.ext`.
 | `previewScale`    | Number - Sets scale factor for 3D object preview in case this item displays too small/big (optional). Only available for type `"Vehicles"`                                   |
 | `permissionLevel` | Number - Sets permission level needed to be able to buy this item. Overrides category permission level (optional).                                                           |
 | `spawnEmpty`      | 0/1 - Sets if this vehicle will spawn with empty inventory (optional). Overrides category setting. Only available for type `"Vehicles"`                                      |
-| `vehicleInit`     | String - Variants and animations array in format "[variant,animations]". See [BIS_fnc_initVehicle](https://community.bistudio.com/wiki/BIS_fnc_initVehicle) for possible values (optional). |
+| `vehicleInit`     | String - Variants and animations array in format "[variant,animations]". See [BIS_fnc_initVehicle](https://community.bistudio.com/wiki/BIS_fnc_initVehicle) for possible values (optional). Only available for type `"Vehicles"` |
 | `condition`       | String - Condition for this item to be displayed (optional). Does *not* Override category condition.                                                                         |
 | `tracking`        | 0/1 - Sets if purchases will be tracked and saved in profileNamespace of server (optional). Overrides category setting. Default is 0.                                        |
 
